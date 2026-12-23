@@ -1,0 +1,7 @@
+interface:
+  display_name: "Paper Writing"
+  short_description: "Outline, draft, and audit ML/CS papers with ABT and checklist"
+  default_prompt: "Use $paper-writing to outline, revise, or run a pre-submission check on my paper."
+
+policy:
+  allow_implicit_invocation: true
